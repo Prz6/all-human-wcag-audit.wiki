@@ -17,7 +17,7 @@ Problemen.
    attribuut.  
 
   Oplossing:
-   * gebruik maken van  alt attribute zoals  <img alt="drawing of a cat" src="...">.
+   * gebruik maken van  alt attribute zoals  (IMG) (ALT) (SRC).
 
   
 2. Background en foreground colors do not have a sufficient contrast ratio.
