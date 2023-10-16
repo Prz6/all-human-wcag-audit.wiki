@@ -5,11 +5,16 @@ je kan met de TAB knop de gehele website navigeren ze maken niet gebruik van een
 
 
 screenreader:
-
 de screenreader werkt niet goed op de website van Audi, en op sommige pagina's werkt het helemaal niet.   
 
 
 Interactieve elementen headings en headmarks:
+De interactieve elementen zijn duidelijk op de website te zien je weet waar je naartoe gaat als je ergens op klikt, de navigatie op de website is ook goed je gaat van links naar rechts en als er niks meer is ga je een balk omlaag en kan je verder navigeren. 
+
+
+
+
+
 
   
 
