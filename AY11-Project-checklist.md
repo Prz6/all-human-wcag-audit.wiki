@@ -7,7 +7,7 @@ je kan met de TAB knop de gehele website navigeren ze maken niet gebruik van een
 
 screenreader:
 
-de screenreader werkt niet goed op de website van Audi, en op sommige pagina's werkt het helemaal niet.   
+de screenreader werkt niet goed op de website van Audi, en op sommige pagina's werkt de screenreader helemaal niet.   
 
 
 Interactieve elementen headings en headmarks:
