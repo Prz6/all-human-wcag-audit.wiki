@@ -17,6 +17,7 @@ Problemen.
    attribuut.  
 
       Oplossing:
+
         * gebruik maken van  alt attribute zoals  (IMG) (ALT) (SRC).
 
   
@@ -24,6 +25,7 @@ Problemen.
     lage contrast tekst is moeilijk of kan helemaal niet gelezen worden door veel gebruikers van de website.
 
       Oplossing:
+
         * Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor grote tekst.
 
 
@@ -31,6 +33,7 @@ Problemen.
    goed geordende koppen die geen niveaus overslaan geven een beter structuur van de pagina weer waardoor het makkelijker is om te navigeren en te begrijpen bij het gebruiken van assistive technologie.
     
       Oplossing:
+
         * start de main content met een H1 element.
 
 
